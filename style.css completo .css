@@ -1,0 +1,214 @@
+/* ------------------------------- */
+/* CONFIGURACIÓN GENERAL */
+/* ------------------------------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #000;
+    color: white;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    max-width: 90%;
+    margin: 100px auto;
+}
+
+h1 {
+    font-size: 2.3rem;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #ff4dc4;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ff85d8;
+    scale: 1.05;
+}
+
+/* ------------------------------- */
+/* ANIMACIÓN 1: BRILLOS (index.html) */
+/* ------------------------------- */
+
+.fondo-brillos {
+    background: radial-gradient(circle at center, #31163c, #000);
+    position: relative;
+}
+
+.fondo-brillos::before {
+    content: "";
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    top: -50%;
+    left: -50%;
+    background-image: radial-gradient(white 2px, transparent 3px);
+    background-size: 50px 50px;
+    animation: brillosMove 12s linear infinite;
+    opacity: 0.5;
+}
+
+@keyframes brillosMove {
+    0% { transform: translate(0,0); }
+    100% { transform: translate(100px,200px); }
+}
+
+/* ------------------------------- */
+/* ANIMACIÓN 2: ESTRELLAS */
+/* ------------------------------- */
+
+.fondo-estrellas {
+    background: black url('../assets/estrellas.png') repeat;
+    animation: starsMove 50s linear infinite;
+}
+
+@keyframes starsMove {
+    from { background-position: 0 0; }
+    to { background-position: -2000px 2000px; }
+}
+
+/* ------------------------------- */
+/* ANIMACIÓN 3: CORAZONES */
+/* ------------------------------- */
+
+.fondo-corazones {
+    background: #120012;
+    position: relative;
+}
+
+.fondo-corazones::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: url('../assets/corazon.png');
+    background-size: 80px;
+    background-repeat: repeat;
+    opacity: 0.2;
+    animation: heartsFloat 8s linear infinite;
+}
+
+@keyframes heartsFloat {
+    from { background-position-y: 100%; }
+    to { background-position-y: -200%; }
+}
+
+/* ------------------------------- */
+/* ANIMACIÓN 4: SATURNO ROTANDO */
+/* ------------------------------- */
+
+.saturno {
+    width: 180px;
+    display: block;
+    margin: 40px auto;
+    animation: saturnoSpin 6s linear infinite;
+}
+
+@keyframes saturnoSpin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.fondo-saturno {
+    background: radial-gradient(circle at center, #1e0033, #000);
+}
+
+/* ------------------------------- */
+/* ANIMACIÓN 5: NUBES */
+/* ------------------------------- */
+
+.fondo-nubes {
+    background: url('../assets/nubes.png') repeat-x;
+    animation: nubesMove 40s linear infinite;
+}
+
+@keyframes nubesMove {
+    from { background-position: 0 0; }
+    to { background-position: -3000px 0; }
+}
+
+/* ------------------------------- */
+/* ANIMACIÓN 6: BRILLITOS PULSANTES */
+/* ------------------------------- */
+
+.fondo-brillitos {
+    background: #0a0019;
+}
+
+.fondo-brillitos::before {
+    content: "";
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    top: -50%;
+    left: -50%;
+    background-image: radial-gradient(#ff77ff 2px, transparent 3px);
+    background-size: 45px 45px;
+    animation: pulseStars 2.5s ease-in-out infinite alternate;
+    opacity: 0.35;
+}
+
+@keyframes pulseStars {
+    from { transform: scale(1); opacity: .3; }
+    to { transform: scale(1.15); opacity: .6; }
+}
+
+/* ------------------------------- */
+/* ANIMACIÓN 7: LUCES MÓVILES */
+/* ------------------------------- */
+
+.fondo-luces {
+    background: linear-gradient(120deg, #18003d, #000, #280036);
+    background-size: 400% 400%;
+    animation: lucesMove 7s ease infinite;
+}
+
+@keyframes lucesMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ------------------------------- */
+/* ANIMACIÓN 8: GALAXIA */
+/* ------------------------------- */
+
+.fondo-galaxia {
+    background: url('../assets/galaxia.jpg') center/cover no-repeat;
+    animation: galaxySpin 40s linear infinite;
+}
+
+@keyframes galaxySpin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* ------------------------------- */
+/* ANIMACIÓN 9: FINAL BRILLANTE */
+/* ------------------------------- */
+
+.fondo-final {
+    background: radial-gradient(circle, #ff44d4, #300020, #000);
+}
+
